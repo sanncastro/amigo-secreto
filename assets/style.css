@@ -1,0 +1,75 @@
+:root {
+  color-scheme: dark;
+  --page: #0c1712;
+  --surface: #14231b;
+  --line: #324337;
+  --text: #f6f1e6;
+  --muted: #c5cfc5;
+  --gold: #e4c184;
+  font-family: system-ui, sans-serif;
+  background: var(--page);
+  color: var(--text);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+.masthead { border-bottom: 1px solid var(--line); }
+.masthead-inner { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand, .year { font-size: .73rem; font-weight: 650; letter-spacing: .17em; }
+.brand span { color: var(--gold); font-size: 1.2rem; margin-right: .4rem; vertical-align: middle; }
+.year { color: var(--gold); }
+.hero {
+  margin-top: 32px;
+  min-height: 410px;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: linear-gradient(90deg, #15271e 14%, #15271e 59%, #15271e28 89%), url("images/natal.webp") right center / auto 112% no-repeat, #15271e;
+}
+.hero-content { padding: clamp(24px, 6vw, 68px); }
+h1, h2, h3 { font-family: Georgia, serif; font-weight: 400; margin: 0; }
+h1 { font-size: clamp(2.55rem, 6.8vw, 5.7rem); line-height: .99; letter-spacing: -.055em; }
+h1 em { color: var(--gold); }
+.tree { font-size: .43em; vertical-align: .18em; letter-spacing: normal; }
+.hero p { color: var(--muted); max-width: 390px; line-height: 1.65; margin: 22px 0; }
+.budget {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 9px;
+  border: 1px solid #706044;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: .86rem;
+  color: var(--gold);
+  background: #101c16;
+}
+.suggestions { padding-block: 47px 50px; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 23px; }
+.section-heading span { color: var(--gold); }
+h2 { font-size: clamp(1.65rem, 4vw, 2.65rem); letter-spacing: -.035em; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.card { min-width: 0; display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 17px; background: var(--surface); }
+.card img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; background: #203229; }
+.card-content { display: flex; flex: 1; flex-direction: column; padding: 22px; }
+h3 { font-size: 1.6rem; letter-spacing: -.025em; }
+.description, .features { font-size: .91rem; line-height: 1.58; color: var(--muted); }
+.description { margin: 9px 0; }
+.features { padding-left: 1.1rem; margin: 0 0 16px; }
+.features li + li { margin-top: 4px; }
+.features li::marker { color: var(--gold); }
+.reference { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 44px; padding: 8px 12px; text-decoration: none; border: 1px solid #6d6047; border-radius: 9px; color: var(--gold); font-weight: 650; font-size: .84rem; transition: background .18s, color .18s; }
+.reference:hover { background: var(--gold); color: var(--page); }
+a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+footer { border-top: 1px solid var(--line); padding: 21px 0 33px; color: var(--muted); font-size: .87rem; line-height: 1.65; }
+footer p { max-width: 680px; margin: auto; text-align: center; }
+@media (max-width: 850px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 550px) {
+  .wrap { width: calc(100% - 32px); }
+  .masthead-inner { min-height: 55px; }
+  .hero { margin-top: 20px; min-height: 355px; background-image: linear-gradient(90deg, #15271ef2, #15271eb0), url("images/natal.webp"); }
+  .suggestions { padding-block: 33px; }
+  .cards { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { .reference { transition: none; } }
