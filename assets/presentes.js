@@ -30,7 +30,7 @@ const presentes = [
     referencia: "https://br.shp.ee/vziGRAj7",
     descricao: "Para usar o Samsung DeX do Galaxy S25 Ultra em um monitor ou TV.",
     detalhes: [
-      "Precisa transmitir vídeo pela saída HDMI",,
+      "Precisa transmitir vídeo pela saída HDMI",
       "De preferência com USB-A e entrada USB-C para carregamento",
     ],
   },
